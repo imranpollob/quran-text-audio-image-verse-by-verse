@@ -5,6 +5,7 @@ Contents included:
 📄 Text:
 - 🇸🇦 Arabic text verse by verse
 - 🇧🇩 Bangla text verse by verse
+- 🇬🇧 English translation text verse by verse
 
 🎵 Audio:
 - 🇸🇦 Arabic audio verse by verse from two different readers
@@ -25,6 +26,8 @@ Contents included:
 
 🖋️ Others:
 - CSS file for PDMS font
+
+> English translation text was transcribed from the English translation images and checked against them; a few spots (e.g. `Lo!I` in 8:48) follow the images as printed.
 
 > You will see boxes in json which can be automatically omitted by using [PDMS Font](/fonts/pdms). 
 Then apply [this css](/fonts/pdms/style.css) to the arabic text.
