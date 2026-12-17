@@ -7,7 +7,7 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "bangla": "[awed, wondering] যখন আসমান ফেটে পড়বে,"
+      "bangla": "[awed, solemn] যখন আসমান ফেটে পড়বে,"
     },
     {
       "ayah_number": 2,
@@ -15,7 +15,7 @@
     },
     {
       "ayah_number": 3,
-      "bangla": "[awed, wondering] যখন সাগরকে উত্তাল করে তোলা হবে,"
+      "bangla": "[awed, solemn] যখন সাগরকে উত্তাল করে তোলা হবে,"
     },
     {
       "ayah_number": 4,
@@ -23,11 +23,11 @@
     },
     {
       "ayah_number": 5,
-      "bangla": "[awed, solemn] তখন প্রতিটি মানুষই জেনে যাবে, সে এখানকার জন্যে কি পাঠিয়েছে এবং কি এমন কাজ সে রেখে এসেছিলো, যার পাপ পুণ্য কেয়ামত পর্যন্ত তার হিসেবে জমা হয়েছে;"
+      "bangla": "[solemn, deliberate] তখন প্রতিটি মানুষই জেনে যাবে, সে এখানকার জন্যে কি পাঠিয়েছে এবং কি এমন কাজ সে রেখে এসেছিলো, যার পাপ পুণ্য কেয়ামত পর্যন্ত তার হিসেবে জমা হয়েছে;"
     },
     {
       "ayah_number": 6,
-      "bangla": "[earnest, direct] হে মানুষ, কোন্ জিনিসটি তোমাকে তোমার মহামহিম মালিকের ব্যাপারে ধোকায় ফেলে রাখলো?"
+      "bangla": "[grave, questioning] হে মানুষ, কোন্ জিনিসটি তোমাকে তোমার মহামহিম মালিকের ব্যাপারে ধোকায় ফেলে রাখলো?"
     },
     {
       "ayah_number": 7,
@@ -39,23 +39,23 @@
     },
     {
       "ayah_number": 9,
-      "bangla": "[awed, solemn] না [pause] এ কি! [pause] [emphatic] তোমরা শেষ বিচারের দিনটিকেই অস্বীকার করছো!"
+      "bangla": "[stern, emphatic] না [pause] এ কি! [stern, disapproving] [emphatic] তোমরা শেষ বিচারের দিনটিকেই অস্বীকার করছো!"
     },
     {
       "ayah_number": 10,
-      "bangla": "[awed, solemn] অবশ্যই তোমাদের ওপর পাহারাদার নিযুক্ত আছে,"
+      "bangla": "[solemn, warning] অবশ্যই তোমাদের ওপর পাহারাদার নিযুক্ত আছে,"
     },
     {
       "ayah_number": 11,
-      "bangla": "[awed, solemn] এরা হচ্ছে সম্মানিত লেখক,"
+      "bangla": "[solemn, warning] এরা হচ্ছে সম্মানিত লেখক,"
     },
     {
       "ayah_number": 12,
-      "bangla": "[awed, solemn] তারা জানে তোমরা যা কিছু করছো"
+      "bangla": "[solemn, warning] তারা জানে তোমরা যা কিছু করছো"
     },
     {
       "ayah_number": 13,
-      "bangla": "[awed, solemn] নিঃসন্দেহে নেক লোকেরা সেদিন আল্লাহর অসীম নেয়ামতে পরমানন্দে থাকবে,"
+      "bangla": "[joyful, gentle] নিঃসন্দেহে নেক লোকেরা সেদিন আল্লাহর অসীম নেয়ামতে পরমানন্দে থাকবে,"
     },
     {
       "ayah_number": 14,
@@ -63,23 +63,23 @@
     },
     {
       "ayah_number": 15,
-      "bangla": "[awed, solemn] শেষ বিচারের দিন তারা সবাই ঠিকমতো সেখানে পৌঁছে যাবে।"
+      "bangla": "[solemn, warning] শেষ বিচারের দিন তারা সবাই ঠিকমতো সেখানে পৌঁছে যাবে।"
     },
     {
       "ayah_number": 16,
-      "bangla": "[awed, solemn] সেখান থেকে তারা আর কোনোদিনই অদৃশ্য থাকবে না;"
+      "bangla": "[grave, ominous] সেখান থেকে তারা আর কোনোদিনই অদৃশ্য থাকবে না;"
     },
     {
       "ayah_number": 17,
-      "bangla": "[awed, solemn] তুমি কি জানো? [pause] [questioning] শেষ বিচারের দিনটি কি?"
+      "bangla": "[grave, questioning] তুমি কি জানো? [pause] [questioning] শেষ বিচারের দিনটি কি?"
     },
     {
       "ayah_number": 18,
-      "bangla": "[awed, solemn] তুমি কি আসলেই জানো, সে দিনটি কি?"
+      "bangla": "[grave, questioning] তুমি কি আসলেই জানো, সে দিনটি কি?"
     },
     {
       "ayah_number": 19,
-      "bangla": "[awed, solemn] যেদিন কোনো মানুষই একজন আরেক জনের কাজে আসবে না; [pause] সেদিন ফয়সালার চূড়ান্ত ক্ষমতা থাকবে আল্লাহ তায়ালার হাতে"
+      "bangla": "[awed, solemn] যেদিন কোনো মানুষই একজন আরেক জনের কাজে আসবে না; [pause] [reverent, firm] সেদিন ফয়সালার চূড়ান্ত ক্ষমতা থাকবে আল্লাহ তায়ালার হাতে।"
     }
   ]
 }

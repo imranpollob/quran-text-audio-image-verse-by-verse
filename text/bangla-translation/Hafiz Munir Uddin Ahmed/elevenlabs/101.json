@@ -7,15 +7,15 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "bangla": "[awed, wondering] এক মহা বিপর্যয় সৃষ্টিকারী দুর্যোগ!"
+      "bangla": "[intense, emphatic] এক মহা বিপর্যয় সৃষ্টিকারী দুর্যোগ!"
     },
     {
       "ayah_number": 2,
-      "bangla": "[awed, solemn] কি সে মহাদুর্যোগ?"
+      "bangla": "[grave, questioning] কি সে মহাদুর্যোগ?"
     },
     {
       "ayah_number": 3,
-      "bangla": "[awed, solemn] তুমি কি জানো [pause] সে মহাদুর্যোগটা কি?"
+      "bangla": "[grave, questioning] তুমি কি জানো [pause] সে মহাদুর্যোগটা কি?"
     },
     {
       "ayah_number": 4,
@@ -27,7 +27,7 @@
     },
     {
       "ayah_number": 6,
-      "bangla": "[awed, solemn] অতঃপর যার ওযনের পাল্লা সেদিন ভারী হবে,"
+      "bangla": "[hopeful, gentle] অতঃপর যার ওযনের পাল্লা সেদিন ভারী হবে,"
     },
     {
       "ayah_number": 7,
@@ -35,7 +35,7 @@
     },
     {
       "ayah_number": 8,
-      "bangla": "[awed, solemn] আর যার ওযনের পাল্লা হালকা হবে,"
+      "bangla": "[grave, somber] আর যার ওযনের পাল্লা হালকা হবে,"
     },
     {
       "ayah_number": 9,
@@ -43,7 +43,7 @@
     },
     {
       "ayah_number": 10,
-      "bangla": "[solemn, warning] তুমি কি জানো সে হাবিয়া দোযখটি কি?"
+      "bangla": "[grave, questioning] তুমি কি জানো [pause] সে হাবিয়া দোযখটি কি?"
     },
     {
       "ayah_number": 11,

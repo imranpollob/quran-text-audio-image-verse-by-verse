@@ -7,39 +7,39 @@
   "ayahs": [
     {
       "ayah_number": 1,
-      "bangla": "[awed, solemn] তোমার কাছে কি চতুর্দিক আচ্ছন্নকারী বিপদের কথা পৌঁছেছে?"
+      "bangla": "[grave, questioning] তোমার কাছে কি চতুর্দিক আচ্ছন্নকারী বিপদের কথা পৌঁছেছে?"
     },
     {
       "ayah_number": 2,
-      "bangla": "[awed, solemn] সে মহা বিপদে কিছু লোকের চেহারা হবে নিম্নগামী,"
+      "bangla": "[grave, somber] সে মহা বিপদে কিছু লোকের চেহারা হবে নিম্নগামী,"
     },
     {
       "ayah_number": 3,
-      "bangla": "[awed, solemn] হবে কক্লান্ত ও পরিশ্রান্ত,"
+      "bangla": "[grave, somber] হবে কক্লান্ত ও পরিশ্রান্ত,"
     },
     {
       "ayah_number": 4,
-      "bangla": "[awed, solemn] তারা সেদিন ঝলসে যাওয়া আগুনে প্রবেশ করবে,"
+      "bangla": "[solemn, warning] তারা সেদিন ঝলসে যাওয়া আগুনে প্রবেশ করবে,"
     },
     {
       "ayah_number": 5,
-      "bangla": "[awed, wondering] ফুটন্ত পানির কুয়া থেকে এদের পানি পান করানো হবে;"
+      "bangla": "[grave, ominous] ফুটন্ত পানির কুয়া থেকে এদের পানি পান করানো হবে;"
     },
     {
       "ayah_number": 6,
-      "bangla": "[awed, wondering] খাবার হিসেবে কাঁটাবিশিষ্ট গাছ ছাড়া তাদের জন্যে আর কিছুই থাকবে না,"
+      "bangla": "[grave, ominous] খাবার হিসেবে কাঁটাবিশিষ্ট গাছ ছাড়া তাদের জন্যে আর কিছুই থাকবে না,"
     },
     {
       "ayah_number": 7,
-      "bangla": "[awed, solemn] এ খাবারটি যেমন তাদের পুষ্ট করবে না, তেমনি তা দ্বারা তাদের ক্ষুধাও মিটবে না;"
+      "bangla": "[grave, ominous] এ খাবারটি যেমন তাদের পুষ্ট করবে না, তেমনি তা দ্বারা তাদের ক্ষুধাও মিটবে না;"
     },
     {
       "ayah_number": 8,
-      "bangla": "[awed, solemn] অপরদিকে কিছু চেহারা থাকবে আনন্দোজ্জ্বল,"
+      "bangla": "[joyful, gentle] অপরদিকে কিছু চেহারা থাকবে আনন্দোজ্জ্বল,"
     },
     {
       "ayah_number": 9,
-      "bangla": "[awed, solemn] সে আনন্দোজ্জ্বল চেহারাগুলো তাদের চেষ্টা সাধনার জন্যে সেদিন ভীষণ খুশী হবে,"
+      "bangla": "[joyful, gentle] সে আনন্দোজ্জ্বল চেহারাগুলো তাদের চেষ্টা সাধনার জন্যে সেদিন ভীষণ খুশী হবে,"
     },
     {
       "ayah_number": 10,
@@ -47,27 +47,27 @@
     },
     {
       "ayah_number": 11,
-      "bangla": "[awed, solemn] সেখানে তারা কোনো বাজে কথা শোনবে না;"
+      "bangla": "[joyful, gentle] সেখানে তারা কোনো বাজে কথা শোনবে না;"
     },
     {
       "ayah_number": 12,
-      "bangla": "[awed, solemn] তাতে থাকবে প্রবহমান ঝর্ণাধারা"
+      "bangla": "[joyful, gentle] তাতে থাকবে প্রবহমান ঝর্ণাধারা"
     },
     {
       "ayah_number": 13,
-      "bangla": "[awed, solemn] তাতে থাকবে সুসজ্জিত উঁচু উঁচু আসন,"
+      "bangla": "[joyful, gentle] তাতে থাকবে সুসজ্জিত উঁচু উঁচু আসন,"
     },
     {
       "ayah_number": 14,
-      "bangla": "[awed, solemn] সাজানো থাকবে নানা ধরনের পানপাত্র,"
+      "bangla": "[joyful, gentle] সাজানো থাকবে নানা ধরনের পানপাত্র,"
     },
     {
       "ayah_number": 15,
-      "bangla": "[awed, solemn] থাকবে সারি সারি গালিচা ও রেশমের বালিশ,"
+      "bangla": "[joyful, gentle] থাকবে সারি সারি গালিচা ও রেশমের বালিশ,"
     },
     {
       "ayah_number": 16,
-      "bangla": "[awed, solemn] আরো থাকবে উৎকৃষ্ট কার্পেটের বিছানা;"
+      "bangla": "[joyful, gentle] আরো থাকবে উৎকৃষ্ট কার্পেটের বিছানা;"
     },
     {
       "ayah_number": 17,
@@ -75,23 +75,23 @@
     },
     {
       "ayah_number": 18,
-      "bangla": "[awed, solemn] আকাশের দিকে তাকিয়ে দেখে না? [pause] [emphatic] কিভাবে তাকে উঁচু করে রাখা হয়েছে!"
+      "bangla": "[questioning] আকাশের দিকে তাকিয়ে দেখে না? [pause] [awed, wondering] কিভাবে তাকে উঁচু করে রাখা হয়েছে!"
     },
     {
       "ayah_number": 19,
-      "bangla": "[awed, solemn] পাহাড়গুলোর দিকে দেখে না? [pause] [emphatic] কিভাবে তাদের যমীনে পুতে রাখা হয়েছে!"
+      "bangla": "[questioning] পাহাড়গুলোর দিকে দেখে না? [pause] [awed, wondering] কিভাবে তাদের যমীনে পুতে রাখা হয়েছে!"
     },
     {
       "ayah_number": 20,
-      "bangla": "[awed, wondering] যমীনের দিকে দেখে না? [pause] [emphatic] কিভাবে তাকে সমতল করে পেতে রাখা হয়েছে!"
+      "bangla": "[questioning] যমীনের দিকে দেখে না? [pause] [awed, wondering] কিভাবে তাকে সমতল করে পেতে রাখা হয়েছে!"
     },
     {
       "ayah_number": 21,
-      "bangla": "[awed, wondering] তুমি তাদের এগুলো স্মরণ করাতে থাকো তুমি তো একজন উপদেশদানকারী মাত্র;"
+      "bangla": "[calm, firm] তুমি তাদের এগুলো স্মরণ করাতে থাকো তুমি তো একজন উপদেশদানকারী মাত্র;"
     },
     {
       "ayah_number": 22,
-      "bangla": "[awed, solemn] তুমি তো তাদের ওপর বল প্রয়োগকারী কোনো দারোগা নও,"
+      "bangla": "[calm, firm] তুমি তো তাদের ওপর বল প্রয়োগকারী কোনো দারোগা নও,"
     },
     {
       "ayah_number": 23,
@@ -103,11 +103,11 @@
     },
     {
       "ayah_number": 25,
-      "bangla": "[awed, solemn] অবশ্যই তাদের প্রত্যাবর্তন হবে আমার দিকে,"
+      "bangla": "[solemn, warning] অবশ্যই তাদের প্রত্যাবর্তন হবে আমার দিকে,"
     },
     {
       "ayah_number": 26,
-      "bangla": "[awed, solemn] অতঃপর তাদের হিসাব নেয়ার দায়িত্ব সম্পূর্ণত আমার ওপর"
+      "bangla": "[solemn, warning] অতঃপর তাদের হিসাব নেয়ার দায়িত্ব সম্পূর্ণত আমার ওপর।"
     }
   ]
 }
